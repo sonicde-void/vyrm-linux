@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "karyan40024@gmail.com",
+                "Name": "nerdyslacker"
+            }
+        ],
+        "Id": "vyrm",
+        "License": "LGPLv3",
+        "Name": "Vyrm",
+        "Name[en_GB]": "Vyrm"
+    }
+}

@@ -8,5 +8,5 @@ plugin=org.kde.plasma.folder
 wallpaperplugin=org.kde.image
 
 [Containments][445][Wallpaper][org.kde.image][General]
-Image=file:///usr/share/wallpapers/SonicVoid/
+Image=file:///usr/share/wallpapers/Vyrm/
 SlidePaths=/usr/share/wallpapers/

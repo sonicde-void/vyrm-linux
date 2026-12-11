@@ -1,0 +1,20 @@
+[Desktop Entry]
+Categories=Settings;PackageManager;
+Comment[en_US]=Software and system management for Void Linux
+Comment=Software and system management for Void Linux
+Exec=sysentra --background
+GenericName[en_US]=
+GenericName=
+Icon=sysentra
+MimeType=
+Name[en_US]=Sysentra
+Name=Sysentra
+Path=
+StartupNotify=true
+StartupWMClass=io.github.nerdyslacker.Sysentra
+Terminal=false
+TerminalOptions=
+Type=Application
+Version=1.0
+X-KDE-SubstituteUID=false
+X-KDE-Username=
